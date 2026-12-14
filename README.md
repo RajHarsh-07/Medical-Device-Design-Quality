@@ -48,5 +48,19 @@ Self-study exercises in medical device **design quality**, built while moving fr
 - %GRR of tolerance: <10% acceptable, 10-30% depends on criticality, >30% not acceptable (AIAG guideline; company procedures set the actual criteria).
 - Cp = spread only; Cpk = spread + position. Cp good but Cpk low -> re-centre; Cp low -> reduce variation. Trust the measurement first, then judge the process.
 
+## Module Z3 - Nonconformance, CAPA escalation, field actions and design transfer
+
+**Goal:** handle a nonconforming CTQ from discovery to closure: NCR, containment, MRB disposition, CAPA decision and field action assessment.
+
+**Files**
+- [`Z3_NCR_MRB_Record.pdf`](Z3_NCR_MRB_Record.pdf) - one-page NCR and MRB record for a thread runout nonconformance on the practice bone screw (fictional supplier and event).
+
+**Key takeaways**
+- Containment first (quarantine the lot and check stock), then disposition: scrap, rework, repair, use as is, or return to vendor. Use as is on a CTQ is almost never acceptable.
+- Escalate an NC to CAPA on recurrence, CTQ severity, systemic cause, field escape or an adverse trend; a SCAR is one action inside the CAPA, not a replacement for it.
+- If affected product has shipped: health hazard evaluation (ISO 14971), then removal or correction and reporting (21 CFR 806, EU MDR Art. 89 FSCA). Recall classes are assigned by FDA.
+- Design transfer is approved only when CTQs have inspection plans, proven gauges (GRR), validated processes, qualified suppliers (FAI) and work instructions.
+
 ## Planned modules
-- Z3 - Nonconformance (NCR/MRB), field actions, design transfer
+- Z4 - Procedures, audit awareness, 510(k) and technical file basics
+- Z5 - Process validation (IQ/OQ/PQ)
