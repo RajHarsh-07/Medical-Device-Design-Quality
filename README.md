@@ -61,6 +61,28 @@ Self-study exercises in medical device **design quality**, built while moving fr
 - If affected product has shipped: health hazard evaluation (ISO 14971), then removal or correction and reporting (21 CFR 806, EU MDR Art. 89 FSCA). Recall classes are assigned by FDA.
 - Design transfer is approved only when CTQs have inspection plans, proven gauges (GRR), validated processes, qualified suppliers (FAI) and work instructions.
 
-## Planned modules
-- Z4 - Procedures, audit awareness, 510(k) and technical file basics
-- Z5 - Process validation (IQ/OQ/PQ)
+## Module Z4 - Procedures, audits, 510(k) and EU technical documentation
+
+**Goal:** understand how the quality system is documented and audited, and how design evidence supports a US 510(k) and an EU MDR technical file.
+
+**Files**
+- [`Z4_510k_GSPR_Extract.pdf`](Z4_510k_GSPR_Extract.pdf) - 510(k) substantial equivalence comparison against a hypothetical predicate, how a new coating would be addressed, and an EU MDR Annex I GSPR checklist extract for the practice bone screw.
+
+**Key takeaways**
+- Document hierarchy: quality manual, procedures (who/what/when across roles), work instructions (how, at one station), forms and records. Documents are revised; records are never altered.
+- Audits are first, second or third party; findings are major, minor or observations. Show the record, answer only what is asked.
+- A 510(k) device is cleared, not approved: same intended use as a predicate and no new questions of safety or effectiveness. PMA for Class III, De Novo when there is no predicate.
+- In the EU a notified body reviews the technical documentation and QMS before CE marking; the file is updated through its life from complaint trends, the risk file and the PSUR.
+
+## Module Z5 - Process validation (IQ/OQ/PQ)
+
+**Goal:** decide when a process must be validated instead of verified, and plan, run and report an IQ/OQ/PQ, including how a failure and a later change are handled.
+
+**Files**
+- [`Z5_Process_Validation_Summary.pdf`](Z5_Process_Validation_Summary.pdf) - one-page protocol and report summary for sealing the bone screw's sterile pouch: acceptance criteria, IQ/OQ/PQ results, an OQ failure handled as a deviation, routine monitoring and revalidation triggers (fictional process and data).
+
+**Key takeaways**
+- Validate when the output cannot be fully verified afterwards (sealing, sterilisation, welding, coating); verify when every part can be checked with a proven gauge.
+- IQ: installed as specified. OQ: good output across the whole window, tested at the limits. PQ: consistent output under real production conditions.
+- Acceptance criteria are approved in the protocol before testing; a failure is investigated, never retested until it passes.
+- Any change to equipment, material, supplier or parameters goes through change control, which decides how much revalidation is needed.
